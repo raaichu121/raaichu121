@@ -5,7 +5,7 @@
   <a href="https://linkedin.com/in/ashwani-kr-chaudhari">
     <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=Linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:youremail@example.com">
+  <a href="mailto:aashwani2001@gmail.com">
     <img src="https://img.shields.io/badge/-Email-D14836?style=flat&logo=Gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://raaichu121.github.io/ashwani.kr/">
